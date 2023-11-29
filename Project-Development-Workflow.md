@@ -4,11 +4,11 @@ Embarking on a journey of innovation and community collaboration, Geovistory's d
 
 **Step 1: Idea**
 
-Someone from the community has an idea for a new feature, improvement, or data model and reports it on Discord or in the Geovistory Discussions. If the message reaches us via Discord, the core team opens a discussion in the Geovistory Discussions. Ideas can come from anyone: users, interested individuals, as well as team members like stakeholders, developers, data analysts, community promoters, etc.
+Someone from the community has an idea for a new feature, improvement, or data model and reports it on [Discord](https://discord.gg/pjcwjnruVb) or in the [Geovistory Discussions](https://github.com/orgs/geovistory/discussions). If the message reaches us via Discord, the core team opens a discussion in the Geovistory Discussions. Ideas can come from anyone: users, interested individuals, as well as team members like stakeholders, developers, data analysts, community promoters, etc.
 
 **Step 2: Discussion**
 
-The idea is publicly discussed in the Geovistory Discussions. The Geovistory team addresses potential questions and moderates the discussion. Once the discussion allows, members of the Geovistory team create one or more GitHub issues in the corresponding GitHub repository. These can be software development issues or data/modeling issues. They are linked in the discussion.
+The idea is publicly discussed in the [Geovistory Discussions](https://github.com/orgs/geovistory/discussions). The Geovistory team addresses potential questions and moderates the discussion. Once the discussion allows, members of the Geovistory team create one or more GitHub issues in the corresponding GitHub repository. These can be software development issues or data/modeling issues. They are linked in the discussion.
 
 **Step 3: Planning**
 
