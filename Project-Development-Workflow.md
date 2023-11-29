@@ -1,4 +1,4 @@
-Embarking on a journey of innovation and community collaboration, Geovistory's development unfolds through a strategic seven-step process.
+Geovistory is created by the community for the community. Here, the process from an idea to implementation is outlined.
 
 ![project-development-workflow](https://github.com/geovistory/.github/assets/10991869/4f9513a8-b54b-42c8-a110-4cad4e502f57)
 
