@@ -8,7 +8,7 @@ Someone from the community has an idea for a new feature, improvement, or data m
 
 **Step 2: Discussion**
 
-The idea is publicly discussed in the [Geovistory Discussions](https://github.com/orgs/geovistory/discussions). The Geovistory team addresses potential questions and moderates the discussion. Once the discussion allows, members of the Geovistory team create one or more GitHub issues in the corresponding GitHub repository. These can be software development issues or data/modeling issues. They are linked in the discussion.
+The idea is publicly discussed in the [Geovistory Discussions](https://github.com/orgs/geovistory/discussions). The Geovistory team addresses potential questions and moderates the discussion. Once the discussion allows, members of the Geovistory team create one or more GitHub issues in the corresponding GitHub repository. The functional requirements can be written in the issue as part of this step 2. These can be software development issues or data/modeling issues. They are linked in the discussion.
 
 **Step 3: Planning**
 
